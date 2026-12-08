@@ -8,7 +8,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '',       // relative — Vite dev proxy handles /api → :8000
+  baseURL: import.meta.env.VITE_API_BASE_URL || '', // Vite dev proxy locally; VITE_API_BASE_URL in production
   timeout: 120000,   // 2 minutes — YOLO inference on CPU can be slow
 });
 
