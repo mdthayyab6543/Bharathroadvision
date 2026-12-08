@@ -1,0 +1,27 @@
+{
+  "generated_at_utc": "2026-11-13T16:17:19.265780+00:00",
+  "source_severity_json": "outputs/severity/phase6_assessment_20261113_verified/severity_results.json",
+  "manual_gps_csv": null,
+  "database_path": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/data/pothole_geospatial.db",
+  "total_images_evaluated": 5,
+  "images_with_valid_gps": 0,
+  "images_with_missing_gps": 5,
+  "total_detections_processed": 0,
+  "geolocated_records_count": 0,
+  "missing_gps_records_count": 0,
+  "total_clusters_formed": 0,
+  "cluster_radius_meters": 50.0,
+  "outputs": {
+    "database": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/data/pothole_geospatial.db",
+    "geojson": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/outputs/geospatial/phase7_verified_model_run/potholes.geojson",
+    "missing_report": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/outputs/geospatial/phase7_verified_model_run/missing_gps_report.json",
+    "clusters": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/outputs/geospatial/phase7_verified_model_run/spatial_clusters.json",
+    "map_html": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/outputs/geospatial/phase7_verified_model_run/pothole_map.html"
+  },
+  "limitations": {
+    "depth_measured": false,
+    "traffic_volume_measured": false,
+    "repair_urgency_certified": false,
+    "statement": "Geo-spatial clusters and maintenance indicators are visual spatial grouping heuristics. They do not constitute an official municipal civil engineering inspection or repair order."
+  }
+}

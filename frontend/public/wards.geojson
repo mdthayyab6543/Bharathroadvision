@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Tumakuru North Ward", "color": "#2563eb" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.05, 13.35], [77.05, 13.50], [77.25, 13.50], [77.25, 13.35], [77.05, 13.35]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Bengaluru Central Ward", "color": "#0d9488" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.50, 12.90], [77.50, 13.05], [77.70, 13.05], [77.70, 12.90], [77.50, 12.90]]]
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+# Geo-Spatial Road Maintenance Mapping Configuration
+# PROVISIONAL DEMONSTRATION ASSUMPTIONS:
+# Spatial clustering radius and coordinate parameters are for demonstration only.
+
+database:
+  default_db_path: data/pothole_geospatial.db
+
+clustering:
+  radius_meters: 50.0  # Group potholes within 50 meters into a single hotspot cluster
+
+map:
+  default_center: [12.9716, 77.5946] # Fallback center (Bangalore, India) if empty
+  default_zoom: 13
+  tile_layer: OpenStreetMap
+  colors:
+    low: "#28a745"     # Green
+    medium: "#ffc107"  # Amber / Yellow
+    high: "#dc3545"    # Red
+
+coordinate_bounds:
+  min_latitude: -90.0
+  max_latitude: 90.0
+  min_longitude: -180.0
+  max_longitude: 180.0
+
+provenance:
+  exif_source: exif
+  manual_source: manual_verified

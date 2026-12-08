@@ -1,0 +1,51 @@
+{
+  "model": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/outputs/training/cpu_pilot_5ep/weights/best.pt",
+  "dataset_yaml": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/configs/dataset.yaml",
+  "split": "val",
+  "device": "cpu",
+  "torch_threads": 4,
+  "torch_interop_threads": 1,
+  "imgsz": 512,
+  "batch": 2,
+  "workers": 0,
+  "cache": false,
+  "amp": false,
+  "plots": true,
+  "cuda_available": false,
+  "model_device": "cpu",
+  "class_names": {
+    "0": "pothole"
+  },
+  "dataset_validation": {
+    "root": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/data/processed/curated_rgb_pothole",
+    "split_images": {
+      "train": 914,
+      "val": 161,
+      "test": 0
+    },
+    "split_labels": {
+      "train": 914,
+      "val": 161,
+      "test": 0
+    },
+    "missing_labels": [],
+    "orphan_labels": [],
+    "invalid_images": [],
+    "invalid_labels": [],
+    "duplicate_stems": [],
+    "duplicate_hashes": [],
+    "warnings": [
+      "test: image directory is absent; split is allowed to be absent"
+    ],
+    "errors": [],
+    "ok": true
+  },
+  "duration_seconds": 11.631,
+  "metrics": {
+    "metrics/precision(B)": 0.3470135630813917,
+    "metrics/recall(B)": 0.2641509433962264,
+    "metrics/mAP50(B)": 0.23376385503114844,
+    "metrics/mAP50-95(B)": 0.07727982357592761,
+    "fitness": 0.07727982357592761
+  }
+}

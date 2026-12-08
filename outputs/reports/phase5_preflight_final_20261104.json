@@ -1,0 +1,24 @@
+{
+  "root": "data/processed/curated_rgb_pothole",
+  "split_images": {
+    "train": 914,
+    "val": 161,
+    "test": 0
+  },
+  "split_labels": {
+    "train": 914,
+    "val": 161,
+    "test": 0
+  },
+  "missing_labels": [],
+  "orphan_labels": [],
+  "invalid_images": [],
+  "invalid_labels": [],
+  "duplicate_stems": [],
+  "duplicate_hashes": [],
+  "warnings": [
+    "test: image directory is absent; split is allowed to be absent"
+  ],
+  "errors": [],
+  "ok": true
+}

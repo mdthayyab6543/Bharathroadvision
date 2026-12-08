@@ -1,0 +1,370 @@
+/* frontend/src/pages/Home.css */
+.brv-home {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   Hero Section — Clean, Pixel-Aligned with Approved Mockup Reference
+   - NO embedded text or buttons in the background image
+   - Solid #01203f on the left for crisp typography
+   - Pure expressway scenery and Sir M. Visvesvaraya on the right
+   - 3 buttons strictly in one horizontal row on desktop
+   -------------------------------------------------------------------------- */
+.hero-banner {
+  border-radius: 18px;
+  color: var(--brv-white);
+  padding: 3.25rem 3.5rem;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background-color: #01203f;
+  background-image: url('../assets/hero_highway_mv_scene.png');
+  background-position: right center;
+  background-size: auto 100%;
+  background-repeat: no-repeat;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+}
+
+/* Lower Edge Tricolor Ribbon */
+.hero-banner::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #ff9800 0%, #ffffff 50%, #009688 100%);
+  z-index: 4;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(360px, 600px) 1fr;
+  align-items: center;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+/* National Smart Infrastructure Research Pill */
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 152, 0, 0.12);
+  color: #ff9800;
+  border: 1px solid rgba(255, 152, 0, 0.4);
+  padding: 0.35rem 0.95rem;
+  border-radius: 9999px;
+  font-size: 0.725rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 1.25rem;
+  width: fit-content;
+}
+
+.hero-pill-icon {
+  font-size: 0.95rem;
+}
+
+/* Main Heading */
+.hero-title {
+  font-size: 3.25rem;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin: 0 0 0.85rem;
+  color: #ffffff;
+}
+
+.hero-title .title-highlight {
+  color: #ff9800;
+}
+
+/* Tagline */
+.hero-tagline {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #f1f5f9;
+  margin-bottom: 1rem;
+  letter-spacing: -0.01em;
+}
+
+/* Description */
+.hero-desc {
+  font-size: 0.95rem;
+  color: #94a3b8;
+  line-height: 1.65;
+  margin-bottom: 2.25rem;
+  max-width: 530px;
+}
+
+/* Action Buttons — Horizontal Flex Layout, Exactly 3 Buttons */
+.hero-actions {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.85rem;
+  flex-wrap: nowrap;
+}
+
+.hero-actions .btn {
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding: 0.7rem 1.25rem;
+  border-radius: 8px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: var(--transition);
+}
+
+/* 1. Explore Dashboard */
+.btn-hero-explore {
+  background: #ff9800;
+  color: #ffffff;
+  border: 1px solid #ff9800;
+  box-shadow: 0 4px 12px rgba(255, 152, 0, 0.35);
+}
+
+.btn-hero-explore:hover {
+  background: #f57c00;
+  border-color: #f57c00;
+  transform: translateY(-1px);
+}
+
+/* 2 & 3. Detect Road Damage & Geospatial Map */
+.btn-hero-outline {
+  background: rgba(11, 37, 69, 0.45);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(6px);
+}
+
+.btn-hero-outline:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* Mobile-only tribute element (hidden on desktop screens where hero_highway_mv_scene is visible) */
+.hero-mobile-tribute {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   Responsive Breakpoints
+   -------------------------------------------------------------------------- */
+@media (max-width: 1024px) {
+  .hero-actions {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-banner {
+    background-image: none;
+    background-color: #01203f;
+    padding: 2.5rem 1.5rem;
+    min-height: auto;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .hero-title {
+    font-size: 2.35rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+
+  .hero-actions .btn {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .hero-mobile-tribute {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(11, 37, 69, 0.85);
+    border: 1px solid rgba(255, 152, 0, 0.3);
+    border-radius: 12px;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    margin-top: 1rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  }
+
+  .hero-mobile-portrait {
+    width: 150px;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    margin-bottom: 0.85rem;
+  }
+
+  .hero-mobile-nameplate-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 0.2rem;
+  }
+
+  .hero-mobile-nameplate-sub {
+    font-size: 0.8rem;
+    color: #ff9800;
+    font-weight: 600;
+    margin: 0 0 0.15rem;
+  }
+
+  .hero-mobile-nameplate-dates {
+    font-size: 0.75rem;
+    color: #94a3b8;
+    margin: 0;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Sections: Architectural Pipeline & Severity Triage
+   -------------------------------------------------------------------------- */
+.home-section-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 2.5rem;
+}
+
+.home-section-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--brv-navy);
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.02em;
+}
+
+.home-section-desc {
+  font-size: 1rem;
+  color: var(--brv-text-muted);
+  margin: 0;
+}
+
+.workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 1.5rem;
+}
+
+.workflow-card {
+  background: var(--brv-white);
+  border: 1px solid var(--brv-border);
+  border-radius: var(--radius-md);
+  padding: 1.75rem 1.25rem;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  position: relative;
+  transition: var(--transition);
+}
+
+.workflow-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--brv-navy-light);
+  box-shadow: var(--shadow-md);
+}
+
+.workflow-step-num {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--brv-navy);
+  color: var(--brv-white);
+  font-size: 0.75rem;
+  font-weight: 800;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--brv-white);
+}
+
+.workflow-icon {
+  font-size: 2rem;
+  color: var(--brv-saffron);
+  margin: 0.5rem 0 1rem;
+}
+
+.workflow-card h3 {
+  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+  color: var(--brv-navy);
+}
+
+.workflow-card p {
+  font-size: 0.85rem;
+  color: var(--brv-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.severity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.severity-card {
+  background: var(--brv-white);
+  border: 1px solid var(--brv-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+  transition: var(--transition);
+}
+
+.severity-card.low {
+  border-top: 4px solid var(--sev-low);
+}
+
+.severity-card.medium {
+  border-top: 4px solid var(--sev-med);
+}
+
+.severity-card.high {
+  border-top: 4px solid var(--sev-high);
+}
+
+.severity-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.severity-card h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--brv-navy);
+}
+
+.severity-card p {
+  font-size: 0.875rem;
+  color: var(--brv-text-secondary);
+  line-height: 1.5;
+}

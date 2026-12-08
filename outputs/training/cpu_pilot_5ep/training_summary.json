@@ -1,0 +1,17 @@
+{
+  "run_directory": "outputs/training/cpu_pilot_5ep",
+  "model_path": "models/pretrained/yolo11n.pt",
+  "dataset_yaml": "configs/dataset.yaml",
+  "device": "cpu",
+  "epochs_requested": 5,
+  "results_csv": "outputs/training/cpu_pilot_5ep/results.csv",
+  "best_checkpoint": "outputs/training/cpu_pilot_5ep/weights/best.pt",
+  "last_checkpoint": "outputs/training/cpu_pilot_5ep/weights/last.pt",
+  "metrics": {
+    "metrics/precision(B)": 0.34701356090657365,
+    "metrics/recall(B)": 0.2641509433962264,
+    "metrics/mAP50(B)": 0.23376385503114844,
+    "metrics/mAP50-95(B)": 0.07727982357592761,
+    "fitness": 0.07727982357592761
+  }
+}

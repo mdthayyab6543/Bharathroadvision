@@ -1,0 +1,23 @@
+{
+  "model": "C:/Users/Mohammed_Thayyab/Desktop/CraftMen/outputs/training/cpu_pilot_5ep/weights/best.pt",
+  "dataset_yaml": "C:/Users/Mohammed_Thayyab/Desktop/CraftMen/configs/dataset.yaml",
+  "split": "val",
+  "device": "cpu",
+  "torch_threads": 7,
+  "torch_interop_threads": 1,
+  "imgsz": 512,
+  "batch": 2,
+  "workers": 0,
+  "cache": false,
+  "amp": false,
+  "class_names": {
+    "0": "pothole"
+  },
+  "metrics": {
+    "metrics/precision(B)": 0.34701330815437154,
+    "metrics/recall(B)": 0.2641509433962264,
+    "metrics/mAP50(B)": 0.23376385503114844,
+    "metrics/mAP50-95(B)": 0.07727982357592761,
+    "fitness": 0.07727982357592761
+  }
+}

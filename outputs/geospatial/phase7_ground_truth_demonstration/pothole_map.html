@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Based Pothole Road Maintenance Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    #map { width: 100%; height: 100%; background: #e5e3df; }
+    .header-bar {
+      position: absolute; top: 12px; left: 60px; z-index: 1000;
+      background: rgba(255, 255, 255, 0.95); padding: 10px 18px;
+      border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+    }
+    .header-bar h2 { margin: 0 0 4px 0; font-size: 16px; color: #1f2937; }
+    .header-bar p { margin: 0; font-size: 12px; color: #4b5563; }
+    .legend {
+      position: absolute; bottom: 24px; right: 24px; z-index: 1000;
+      background: white; padding: 12px 16px; border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.15); font-size: 12px; line-height: 20px;
+    }
+    .legend-item { display: flex; align-items: center; margin-bottom: 4px; }
+    .legend-color { width: 14px; height: 14px; border-radius: 50%; margin-right: 8px; display: inline-block; }
+    .empty-state-overlay {
+      position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+      z-index: 1000; background: white; padding: 32px 40px; border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2); text-align: center; max-width: 480px;
+    }
+    .empty-state-overlay h3 { margin: 0 0 10px 0; color: #b91c1c; font-size: 18px; }
+    .empty-state-overlay p { font-size: 13px; color: #4b5563; line-height: 1.5; }
+    .custom-popup { font-size: 12px; }
+    .custom-popup h4 { margin: 0 0 6px 0; font-size: 13px; }
+    .badge { display: inline-block; padding: 2px 6px; border-radius: 4px; color: white; font-weight: 600; font-size: 10px; }
+    .badge-LOW { background: #28a745; }
+    .badge-MEDIUM { background: #d97706; }
+    .badge-HIGH { background: #dc2525; }
+  </style>
+</head>
+<body>
+  <div class="header-bar">
+    <h2>AI-Based Pothole Road Maintenance Map</h2>
+    <p>Total Geolocated Potholes: <strong>6</strong> | Clusters: <strong>2</strong></p>
+  </div>
+
+  <div id="map"></div>
+
+  
+
+  <div class="legend">
+    <strong>Visual Severity</strong>
+    <div class="legend-item"><span class="legend-color" style="background:#dc2525;"></span>HIGH Priority (&ge;60)</div>
+    <div class="legend-item"><span class="legend-color" style="background:#d97706;"></span>MEDIUM Priority (25-59)</div>
+    <div class="legend-item"><span class="legend-color" style="background:#28a745;"></span>LOW Priority (&lt;25)</div>
+    <div class="legend-item"><span class="legend-color" style="background:#6366f1; border: 1px dashed #4338ca;"></span>Spatial Hotspot Cluster</div>
+  </div>
+
+  <script>
+    const map = L.map('map').setView([12.976325, 77.598228], 14);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+
+    const points = [{"lat": 12.97185, "lon": 77.59472, "filename": "Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg", "detection_id": 0, "severity_category": "HIGH", "severity_score": 100.0, "confidence": 1.0, "gps_source": "manual_verified", "captured_at": "2026-11-04 10:16:30 UTC"}, {"lat": 12.9721, "lon": 77.59495, "filename": "Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg", "detection_id": 0, "severity_category": "LOW", "severity_score": 21.43, "confidence": 1.0, "gps_source": "manual_verified", "captured_at": "2026-11-04 10:18:00 UTC"}, {"lat": 12.9721, "lon": 77.59495, "filename": "Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg", "detection_id": 1, "severity_category": "LOW", "severity_score": 6.3, "confidence": 1.0, "gps_source": "manual_verified", "captured_at": "2026-11-04 10:18:00 UTC"}, {"lat": 12.9719, "lon": 77.59475, "filename": "Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg", "detection_id": 0, "severity_category": "HIGH", "severity_score": 100.0, "confidence": 1.0, "gps_source": "manual_verified", "captured_at": "2026-11-04 10:19:15 UTC"}, {"lat": 12.985, "lon": 77.605, "filename": "Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg", "detection_id": 0, "severity_category": "MEDIUM", "severity_score": 32.36, "confidence": 1.0, "gps_source": "manual_verified", "captured_at": "2026-11-04 10:25:00 UTC"}, {"lat": 12.985, "lon": 77.605, "filename": "Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg", "detection_id": 1, "severity_category": "LOW", "severity_score": 16.48, "confidence": 1.0, "gps_source": "manual_verified", "captured_at": "2026-11-04 10:25:00 UTC"}];
+    const clusters = [{"cluster_id": "cluster_001", "lat": 12.9719875, "lon": 77.5948425, "total": 4, "low": 2, "medium": 0, "high": 2, "radius": 50.0}, {"cluster_id": "cluster_002", "lat": 12.985, "lon": 77.605, "total": 2, "low": 1, "medium": 1, "high": 0, "radius": 50.0}];
+
+    function getColor(category) {
+      if (category === 'HIGH') return '#dc2525';
+      if (category === 'MEDIUM') return '#d97706';
+      return '#28a745';
+    }
+
+    // Draw cluster circles
+    clusters.forEach(c => {
+      L.circle([c.lat, c.lon], {
+        radius: c.radius,
+        color: '#6366f1',
+        weight: 1.5,
+        fillColor: '#818cf8',
+        fillOpacity: 0.15,
+        dashArray: '4, 4'
+      }).addTo(map).bindPopup(`
+        <div class="custom-popup">
+          <h4>Hotspot Cluster: ${c.cluster_id}</h4>
+          <p><strong>Total Detections:</strong> ${c.total}</p>
+          <p>HIGH: ${c.high} | MEDIUM: ${c.medium} | LOW: ${c.low}</p>
+          <p><strong>Cluster Radius:</strong> ${c.radius}m</p>
+        </div>
+      `);
+    });
+
+    // Draw pothole markers
+    const markers = [];
+    points.forEach(p => {
+      const color = getColor(p.severity_category);
+      const marker = L.circleMarker([p.lat, p.lon], {
+        radius: 8,
+        fillColor: color,
+        color: '#ffffff',
+        weight: 2,
+        opacity: 1,
+        fillOpacity: 0.9
+      }).addTo(map);
+
+      marker.bindPopup(`
+        <div class="custom-popup">
+          <h4>Pothole Detection #${p.detection_id}</h4>
+          <p><span class="badge badge-${p.severity_category}">${p.severity_category} Severity</span></p>
+          <p><strong>Severity Score:</strong> ${p.severity_score !== null ? p.severity_score : 'N/A'}</p>
+          <p><strong>Detection Confidence:</strong> ${p.confidence !== null ? p.confidence : 'N/A'}</p>
+          <p><strong>Image:</strong> ${p.filename}</p>
+          <p><strong>GPS Source:</strong> ${p.gps_source}</p>
+          <p><strong>Captured:</strong> ${p.captured_at}</p>
+        </div>
+      `);
+      markers.push(marker);
+    });
+
+    if (markers.length > 1) {
+      const group = new L.featureGroup(markers);
+      map.fitBounds(group.getBounds().pad(0.15));
+    }
+  </script>
+</body>
+</html>

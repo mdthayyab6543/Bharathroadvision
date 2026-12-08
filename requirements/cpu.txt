@@ -1,0 +1,20 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+ultralytics==8.4.198
+opencv-python==4.10.0.84
+numpy>=2.5.2
+pandas==2.3.3
+
+PyYAML==6.0.2
+pytest==8.4.2
+
+# Phase 8 — backend dependencies
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+httpx==0.28.1
+pytest-asyncio==0.24.0
+
+Pillow==13.0.0

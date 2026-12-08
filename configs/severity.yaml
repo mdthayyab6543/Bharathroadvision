@@ -1,0 +1,32 @@
+# Pothole Severity Assessment Configuration
+# PROVISIONAL DEMONSTRATION ASSUMPTIONS:
+# These heuristic thresholds and reference parameters are for prototype visual demonstration only.
+# They are NOT scientifically validated engineering thresholds.
+# A 2D camera bounding box cannot measure actual pothole depth, physical dimensions, or road condition.
+
+assessment_type: prototype_visual_heuristic
+reference_area_ratio: 0.10  # 10% of image area maps to maximum severity score (100.0)
+score_scale_max: 100.0
+
+thresholds:
+  low_upper_bound: 25.0     # severity_score < 25.0 -> LOW
+  medium_upper_bound: 60.0  # 25.0 <= severity_score < 60.0 -> MEDIUM
+  # severity_score >= 60.0 -> HIGH
+
+categories:
+  - LOW
+  - MEDIUM
+  - HIGH
+
+overall_indicators:
+  no_detections: NO_DETECTIONS
+  low: LOW
+  medium: MEDIUM
+  high: HIGH
+
+limitations:
+  depth_measured: false
+  volume_measured: false
+  physical_dimensions_measured: false
+  engineering_approved: false
+  statement: "Visual severity is a 2D bounding-box area heuristic only. It does not measure true pothole depth, physical volume, or structural road pavement distress."

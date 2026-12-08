@@ -1,0 +1,110 @@
+{
+  "model": "ground_truth_annotations",
+  "confidence_threshold": 1.0,
+  "images_processed": 5,
+  "class_names": {
+    "0": "pothole"
+  },
+  "results": [
+    {
+      "image": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.jpg",
+      "inference_time_ms": 0.0,
+      "detections": []
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "inference_time_ms": 0.0,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            0.0,
+            233.75,
+            640.0,
+            572.25
+          ]
+        }
+      ]
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+      "inference_time_ms": 0.0,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            304.5,
+            403.75,
+            438.5,
+            469.25
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            195.25,
+            431.25,
+            250.75,
+            477.75
+          ]
+        }
+      ]
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+      "inference_time_ms": 0.0,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            366.75,
+            319.25,
+            590.25,
+            593.75
+          ]
+        }
+      ]
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+      "inference_time_ms": 0.0,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            263.5,
+            267.0,
+            404.5,
+            361.0
+          ]
+        },
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            332.25,
+            226.75,
+            451.75,
+            283.25
+          ]
+        }
+      ]
+    }
+  ]
+}

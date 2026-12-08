@@ -1,0 +1,92 @@
+{
+  "assessment_type": "prototype_visual_heuristic",
+  "generated_at_utc": "2026-11-13T16:00:59.301162+00:00",
+  "source_detections_json": "outputs/inference/phase5_validation_samples_20261113_verified/detections.json",
+  "config_yaml": "configs/severity.yaml",
+  "config_parameters": {
+    "reference_area_ratio": 0.1,
+    "score_scale_max": 100.0,
+    "low_upper_bound": 25.0,
+    "medium_upper_bound": 60.0
+  },
+  "limitations": {
+    "depth_measured": false,
+    "volume_measured": false,
+    "physical_dimensions_measured": false,
+    "engineering_approved": false,
+    "statement": "Visual severity is a 2D bounding-box area heuristic only. It does not measure true pothole depth, physical volume, or structural road distress."
+  },
+  "total_images_processed": 5,
+  "results": [
+    {
+      "image_id": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "total_detections": 0,
+      "valid_detections": 0,
+      "low_count": 0,
+      "medium_count": 0,
+      "high_count": 0,
+      "visual_maintenance_indicator": "NO_DETECTIONS",
+      "detections": [],
+      "rejected_detections": [],
+      "disclaimer": "PROTOTYPE VISUAL HEURISTIC ONLY. Does not measure true pothole depth, volume, or structural road distress. Not an engineering-approved maintenance decision."
+    },
+    {
+      "image_id": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "total_detections": 0,
+      "valid_detections": 0,
+      "low_count": 0,
+      "medium_count": 0,
+      "high_count": 0,
+      "visual_maintenance_indicator": "NO_DETECTIONS",
+      "detections": [],
+      "rejected_detections": [],
+      "disclaimer": "PROTOTYPE VISUAL HEURISTIC ONLY. Does not measure true pothole depth, volume, or structural road distress. Not an engineering-approved maintenance decision."
+    },
+    {
+      "image_id": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "total_detections": 0,
+      "valid_detections": 0,
+      "low_count": 0,
+      "medium_count": 0,
+      "high_count": 0,
+      "visual_maintenance_indicator": "NO_DETECTIONS",
+      "detections": [],
+      "rejected_detections": [],
+      "disclaimer": "PROTOTYPE VISUAL HEURISTIC ONLY. Does not measure true pothole depth, volume, or structural road distress. Not an engineering-approved maintenance decision."
+    },
+    {
+      "image_id": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "total_detections": 0,
+      "valid_detections": 0,
+      "low_count": 0,
+      "medium_count": 0,
+      "high_count": 0,
+      "visual_maintenance_indicator": "NO_DETECTIONS",
+      "detections": [],
+      "rejected_detections": [],
+      "disclaimer": "PROTOTYPE VISUAL HEURISTIC ONLY. Does not measure true pothole depth, volume, or structural road distress. Not an engineering-approved maintenance decision."
+    },
+    {
+      "image_id": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "total_detections": 0,
+      "valid_detections": 0,
+      "low_count": 0,
+      "medium_count": 0,
+      "high_count": 0,
+      "visual_maintenance_indicator": "NO_DETECTIONS",
+      "detections": [],
+      "rejected_detections": [],
+      "disclaimer": "PROTOTYPE VISUAL HEURISTIC ONLY. Does not measure true pothole depth, volume, or structural road distress. Not an engineering-approved maintenance decision."
+    }
+  ]
+}

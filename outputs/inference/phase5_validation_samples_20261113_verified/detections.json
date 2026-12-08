@@ -1,0 +1,44 @@
+{
+  "model": "outputs/training/cpu_pilot_5ep/weights/best.pt",
+  "dataset_yaml": "configs/dataset.yaml",
+  "device": "cpu",
+  "torch_threads": 4,
+  "confidence_threshold": 0.25,
+  "image_size": 512,
+  "images_processed": 5,
+  "class_names": {
+    "0": "pothole"
+  },
+  "results": [
+    {
+      "image": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_20261113_verified/predictions/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.jpg",
+      "inference_time_ms": 2119.877,
+      "detections": []
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_20261113_verified/predictions/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "inference_time_ms": 62.28,
+      "detections": []
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_20261113_verified/predictions/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+      "inference_time_ms": 63.665,
+      "detections": []
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_20261113_verified/predictions/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+      "inference_time_ms": 65.625,
+      "detections": []
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_20261113_verified/predictions/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+      "inference_time_ms": 64.375,
+      "detections": []
+    }
+  ]
+}

@@ -1,0 +1,633 @@
+/* ==========================================================================
+   Pothole Detection & Road Maintenance Dashboard Stylesheet
+   ========================================================================== */
+
+:root {
+  /* BHARAT ROAD VISION colour palette */
+  --brv-navy: #0b2545;          /* Deep navy */
+  --brv-saffron: #ff9800;      /* Saffron orange */
+  --brv-white: #ffffff;        /* White */
+  --brv-green: #009688;        /* Indian green (teal) */
+  --brv-light-gray: #f5f5f5;   /* Light gray background */
+  --brv-grey: #64748b;         /* Grey for text */
+  /* Brand accent colours for cards */
+  --brv-low-bg: #dcfce7;       /* low severity background */
+  --brv-low-text: #166534;
+  --brv-med-bg: #fef3c7;
+  --brv-med-text: #92400e;
+  --brv-high-bg: #fee2e2;
+  --brv-high-text: #991b1b;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --bg-page: #f8fafc;
+  --bg-card: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --border-focus: #93c5fd;
+  --color-low-bg: #dcfce7;
+  --color-low-text: #166534;
+  --color-low-border: #86efac;
+  --color-med-bg: #fef3c7;
+  --color-med-text: #92400e;
+  --color-med-border: #fcd34d;
+  --color-high-bg: #fee2e2;
+  --color-high-text: #991b1b;
+  --color-high-border: #fca5a5;
+}
+
+/* Reset & Box Sizing */
+*, *::before, *::after {
+  box-sizing: border-box;
+
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+
+}
+
+/* --------------------------------------------------------------------------
+   Navigation Bar
+   -------------------------------------------------------------------------- */
+.navbar {
+  background-color: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  height: 56px;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+}
+
+.nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #f8fafc;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-decoration: none;
+  letter-spacing: -0.01em;
+
+}
+
+.nav-brand:hover {
+  color: #93c5fd;
+
+}
+
+.nav-links {
+  display: flex;
+  gap: 0.35rem;
+  align-items: center;
+
+}
+
+.nav-item {
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 0.4rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.15s ease-in-out;
+
+}
+
+.nav-item:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+
+}
+
+.nav-item.active {
+  background-color: rgba(37, 99, 235, 0.35);
+  color: #ffffff;
+  border: 1px solid rgba(147, 197, 253, 0.3);
+
+}
+
+/* --------------------------------------------------------------------------
+   Layout Containers
+   -------------------------------------------------------------------------- */
+.main-content {
+  min-height: calc(100vh - 56px);
+  padding: 2rem 1.5rem 3rem;
+
+}
+
+.page-container {
+  max-width: 1080px;
+  margin: 0 auto;
+
+}
+
+.page-header {
+  margin-bottom: 1.5rem;
+
+}
+
+.page-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin: 0 0 0.35rem;
+  letter-spacing: -0.02em;
+
+}
+
+.page-subtitle {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin: 0;
+
+}
+
+/* --------------------------------------------------------------------------
+   Cards & Grids
+   -------------------------------------------------------------------------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+
+}
+
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.25rem 1rem;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+
+}
+
+.stat-value {
+  font-size: 2.25rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+
+}
+
+.stat-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-weight: 500;
+
+}
+
+.section-heading {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin: 2rem 0 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+
+}
+
+/* --------------------------------------------------------------------------
+   Disclaimer Box
+   -------------------------------------------------------------------------- */
+.disclaimer-box {
+  background-color: #fefce8;
+  border: 1px solid #fde047;
+  border-radius: 8px;
+  padding: 0.85rem 1.1rem;
+  font-size: 0.875rem;
+  color: #854d0e;
+  margin: 1.25rem 0;
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  line-height: 1.45;
+
+}
+
+.disclaimer-icon {
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+
+}
+
+/* --------------------------------------------------------------------------
+   Tables
+   -------------------------------------------------------------------------- */
+.table-container {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow-x: auto;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  margin-top: 1rem;
+
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  text-align: left;
+
+}
+
+.data-table th {
+  background-color: #f1f5f9;
+  color: #334155;
+  font-weight: 600;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+
+}
+
+.data-table td {
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+
+}
+
+.data-table tr:hover td {
+  background-color: #f8fafc;
+
+}
+
+/* --------------------------------------------------------------------------
+   Severity Badges
+   -------------------------------------------------------------------------- */
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+
+}
+
+.badge-low {
+  background-color: var(--color-low-bg);
+  color: var(--color-low-text);
+  border-color: var(--color-low-border);
+
+}
+
+.badge-med {
+  background-color: var(--color-med-bg);
+  color: var(--color-med-text);
+  border-color: var(--color-med-border);
+
+}
+
+.badge-high {
+  background-color: var(--color-high-bg);
+  color: var(--color-high-text);
+  border-color: var(--color-high-border);
+
+}
+
+.badge-neutral {
+  background-color: #f1f5f9;
+  color: #475569;
+  border-color: #cbd5e1;
+
+}
+
+/* --------------------------------------------------------------------------
+   Upload Area
+   -------------------------------------------------------------------------- */
+.upload-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  margin-top: 1.25rem;
+
+}
+
+.file-input-wrapper {
+  margin-bottom: 1.25rem;
+
+}
+
+.file-input {
+  display: block;
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.9rem;
+  color: var(--text-main);
+  background-color: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+
+}
+
+.file-input:hover {
+  border-color: var(--primary);
+
+}
+
+.image-preview-wrapper {
+  margin: 1.25rem 0;
+  text-align: center;
+  background: #0f172a;
+  border-radius: 8px;
+  padding: 0.75rem;
+  max-width: 520px;
+
+}
+
+.image-preview {
+  max-width: 100%;
+  max-height: 340px;
+  border-radius: 4px;
+  display: block;
+  margin: 0 auto;
+
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.4rem;
+  font-size: 0.925rem;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #ffffff;
+
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--primary-hover);
+
+}
+
+.btn-danger {
+  background-color: #dc2626;
+  color: #ffffff;
+
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: #b91c1c;
+
+}
+
+.btn-secondary {
+  background-color: #64748b;
+  color: #ffffff;
+
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: #475569;
+
+}
+
+.btn-outline-danger {
+  background: transparent;
+  color: #dc2626;
+  border: 1px solid #fca5a5;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+}
+
+.btn-outline-danger:hover {
+  background: #fef2f2;
+  border-color: #dc2626;
+
+}
+
+.btn-outline-primary {
+  background: transparent;
+  color: #2563eb;
+  border: 1px solid #93c5fd;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+}
+
+.btn-outline-primary:hover {
+  background: #eff6ff;
+  border-color: #2563eb;
+
+}
+
+/* --------------------------------------------------------------------------
+   Modal Dialogs
+   -------------------------------------------------------------------------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  padding: 1.5rem;
+
+}
+
+.modal-content {
+  background: #ffffff;
+  border-radius: 12px;
+  max-width: 680px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.25), 0 8px 10px -6px rgba(0, 0, 0, 0.2);
+  padding: 1.75rem;
+
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+
+}
+
+/* --------------------------------------------------------------------------
+   Filter Buttons & Pagination
+   -------------------------------------------------------------------------- */
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+
+}
+
+.filter-btn {
+  padding: 0.35rem 0.9rem;
+  border-radius: 9999px;
+  font-size: 0.825rem;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-main);
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+}
+
+.filter-btn:hover {
+  background-color: #f1f5f9;
+
+}
+
+.filter-btn.active {
+  background-color: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+
+}
+
+.pagination-btn {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text-main);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+
+}
+
+/* --------------------------------------------------------------------------
+   Status, Loading & Error States
+   -------------------------------------------------------------------------- */
+.state-box {
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  margin: 1.5rem 0;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+
+}
+
+.state-loading {
+  color: var(--text-muted);
+
+}
+
+.state-error {
+  background-color: #fef2f2;
+  border-color: #fecaca;
+  color: #b91c1c;
+  text-align: left;
+  padding: 1rem 1.25rem;
+
+}
+
+.state-empty {
+  color: var(--text-muted);
+  padding: 3rem 1.5rem;
+
+}
+
+.empty-icon {
+  font-size: 2.75rem;
+  margin-bottom: 0.75rem;
+
+}
+
+/* --------------------------------------------------------------------------
+   Mobile responsiveness
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 1rem;
+    flex-direction: column;
+    height: auto;
+    padding-bottom: 0.5rem;
+  
+}
+  .nav-links {
+    margin-top: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  
+}
+  .main-content {
+    padding: 1.25rem 1rem;
+  
+}
+  .page-title {
+    font-size: 1.4rem;
+  
+}
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  
+}
+
+}

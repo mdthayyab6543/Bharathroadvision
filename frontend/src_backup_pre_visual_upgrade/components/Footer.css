@@ -1,0 +1,7 @@
+.brv-footer {
+  background: var(--brv-navy);
+  color: var(--brv-white);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+}

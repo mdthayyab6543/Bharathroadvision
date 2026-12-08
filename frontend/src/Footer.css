@@ -1,0 +1,15 @@
+/* Premium Footer styling */
+.brv-footer {
+  background-color: var(--brv-navy);
+  color: var(--brv-white);
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.85rem;
+  margin-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+
+.brv-footer p {
+  margin: 0;
+  opacity: 0.85;
+}

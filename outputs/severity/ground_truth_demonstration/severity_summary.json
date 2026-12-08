@@ -1,0 +1,34 @@
+{
+  "assessment_type": "prototype_visual_heuristic",
+  "generated_at_utc": "2026-11-13T16:02:12.261355+00:00",
+  "source_detections_json": "outputs/inference/ground_truth_validation_samples.json",
+  "total_images": 5,
+  "images_with_detections": 4,
+  "images_without_detections": 1,
+  "total_valid_detections": 6,
+  "total_rejected_detections": 0,
+  "counts_by_category": {
+    "LOW": 3,
+    "MEDIUM": 1,
+    "HIGH": 2
+  },
+  "counts_by_maintenance_indicator": {
+    "NO_DETECTIONS": 1,
+    "LOW": 1,
+    "MEDIUM": 1,
+    "HIGH": 2
+  },
+  "config_parameters": {
+    "reference_area_ratio": 0.1,
+    "score_scale_max": 100.0,
+    "low_upper_bound": 25.0,
+    "medium_upper_bound": 60.0
+  },
+  "limitations": {
+    "depth_measured": false,
+    "volume_measured": false,
+    "physical_dimensions_measured": false,
+    "engineering_approved": false,
+    "statement": "Visual severity is a 2D bounding-box area heuristic only. It does not measure true pothole depth, physical volume, or structural road distress."
+  }
+}

@@ -1,0 +1,138 @@
+/* frontend/src/components/NavBar.css */
+.brv-navbar {
+  background-color: var(--brv-navy);
+  border-bottom: 3px solid var(--brv-saffron);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  height: 68px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.2);
+}
+
+.brv-nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+}
+
+.brv-brand-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.brv-brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brv-brand-name {
+  color: var(--brv-white);
+  font-weight: 800;
+  font-size: 1.15rem;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+}
+
+.brv-brand-sub {
+  color: var(--brv-saffron);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.brv-nav-links {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.brv-nav-item {
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: var(--transition);
+}
+
+.brv-nav-item:hover {
+  color: var(--brv-white);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.brv-nav-item.active {
+  color: var(--brv-white);
+  background: var(--brv-navy-surface);
+  border-bottom: 2px solid var(--brv-saffron);
+}
+
+.brv-nav-item.admin-portal {
+  background: var(--brv-green);
+  color: var(--brv-white);
+  margin-left: 0.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.brv-nav-item.admin-portal:hover {
+  background: var(--brv-green-hover);
+}
+
+/* Mobile responsive hamburger */
+.brv-mobile-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--brv-white);
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .brv-navbar {
+    padding: 0 1rem;
+    height: 60px;
+  }
+  
+  .brv-mobile-toggle {
+    display: block;
+  }
+  
+  .brv-nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: var(--brv-navy-dark);
+    flex-direction: column;
+    padding: 1rem;
+    gap: 0.5rem;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
+  }
+  
+  .brv-nav-links.open {
+    display: flex;
+  }
+  
+  .brv-nav-item {
+    width: 100%;
+    padding: 0.75rem 1rem;
+  }
+  
+  .brv-nav-item.admin-portal {
+    margin-left: 0;
+    text-align: center;
+    justify-content: center;
+  }
+}

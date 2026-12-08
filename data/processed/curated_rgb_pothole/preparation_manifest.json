@@ -1,0 +1,29 @@
+{
+  "source_root": "data/raw/curated_rgb/extracted/Data Y12 Final",
+  "source_splits": {
+    "train": "train",
+    "validation": "valid"
+  },
+  "source_class_names": [
+    "Crack",
+    "Pothole",
+    "Surface Erosion"
+  ],
+  "selected_class_name": "Pothole",
+  "source_class_id": 1,
+  "output_class_id": 0,
+  "include_negative_images": true,
+  "official_test_images_found": 0,
+  "train": {
+    "images": 914,
+    "images_with_selected_class": 277,
+    "negative_images": 637,
+    "selected_instances": 768
+  },
+  "validation": {
+    "images": 161,
+    "images_with_selected_class": 51,
+    "negative_images": 110,
+    "selected_instances": 159
+  }
+}

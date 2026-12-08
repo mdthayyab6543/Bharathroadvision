@@ -1,0 +1,135 @@
+/* frontend/src/pages/Home.css */
+.brv-home {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding-bottom: 3rem;
+}
+
+.brv-hero {
+  background: linear-gradient(135deg, var(--brv-navy) 0%, #173860 100%);
+  color: var(--brv-white);
+  padding: 4rem 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(11, 37, 69, 0.15);
+}
+
+.brv-hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.brv-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.75rem 0;
+  color: var(--brv-white);
+}
+
+.brv-tagline {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--brv-saffron);
+  margin: 0 0 0.5rem 0;
+}
+
+.brv-subtitle {
+  font-size: 1.05rem;
+  color: #cbd5e1;
+  margin: 0 0 2rem 0;
+}
+
+.brv-cta {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.brv-btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.brv-btn.brv-primary {
+  background-color: var(--brv-saffron);
+  color: #ffffff;
+  border: 1px solid var(--brv-saffron);
+}
+
+.brv-btn.brv-primary:hover {
+  background-color: #f57c00;
+  border-color: #f57c00;
+  transform: translateY(-2px);
+}
+
+.brv-btn.brv-secondary {
+  background-color: transparent;
+  color: var(--brv-white);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.brv-btn.brv-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: var(--brv-white);
+  transform: translateY(-2px);
+}
+
+.brv-about-section,
+.brv-how-it-works {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.brv-about-section h2,
+.brv-how-it-works h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-top: 0;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--brv-green);
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.brv-about-section p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.brv-how-it-works ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.brv-how-it-works li {
+  position: relative;
+  padding-left: 1.75rem;
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.brv-how-it-works li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: var(--brv-green);
+  font-weight: bold;
+}

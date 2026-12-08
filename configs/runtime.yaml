@@ -1,0 +1,19 @@
+project:
+  device: cpu
+  model: yolo11n.pt
+  allow_model_download: false
+  allow_dataset_download: false
+
+runtime:
+  torch_threads: 4
+  torch_interop_threads: 1
+  workers: 0
+  cache: false
+  amp: false
+
+baseline:
+  image_size: 512
+  batch_size: 2
+  smoke_epochs: 10
+  training_enabled: false
+

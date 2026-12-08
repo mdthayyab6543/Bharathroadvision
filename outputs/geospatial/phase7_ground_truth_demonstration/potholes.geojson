@@ -1,0 +1,143 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated_at_utc": "2026-11-13T16:17:37.591222+00:00",
+    "total_features": 6,
+    "coordinate_format": "WGS84 [longitude, latitude]",
+    "disclaimer": "Prototype visual severity coordinates. Does not replace certified engineering road maintenance assessments."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.59472,
+          12.97185
+        ]
+      },
+      "properties": {
+        "id": null,
+        "image_filename": "Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+        "detection_id": 0,
+        "source_type": "ground_truth_annotation",
+        "confidence": 1.0,
+        "severity_score": 100.0,
+        "severity_category": "HIGH",
+        "altitude": 921.2,
+        "gps_source": "manual_verified",
+        "captured_at": "2026-11-04 10:16:30 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.59495,
+          12.9721
+        ]
+      },
+      "properties": {
+        "id": null,
+        "image_filename": "Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+        "detection_id": 0,
+        "source_type": "ground_truth_annotation",
+        "confidence": 1.0,
+        "severity_score": 21.43,
+        "severity_category": "LOW",
+        "altitude": 919.8,
+        "gps_source": "manual_verified",
+        "captured_at": "2026-11-04 10:18:00 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.59495,
+          12.9721
+        ]
+      },
+      "properties": {
+        "id": null,
+        "image_filename": "Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+        "detection_id": 1,
+        "source_type": "ground_truth_annotation",
+        "confidence": 1.0,
+        "severity_score": 6.3,
+        "severity_category": "LOW",
+        "altitude": 919.8,
+        "gps_source": "manual_verified",
+        "captured_at": "2026-11-04 10:18:00 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.59475,
+          12.9719
+        ]
+      },
+      "properties": {
+        "id": null,
+        "image_filename": "Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+        "detection_id": 0,
+        "source_type": "ground_truth_annotation",
+        "confidence": 1.0,
+        "severity_score": 100.0,
+        "severity_category": "HIGH",
+        "altitude": 921.0,
+        "gps_source": "manual_verified",
+        "captured_at": "2026-11-04 10:19:15 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.605,
+          12.985
+        ]
+      },
+      "properties": {
+        "id": null,
+        "image_filename": "Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+        "detection_id": 0,
+        "source_type": "ground_truth_annotation",
+        "confidence": 1.0,
+        "severity_score": 32.36,
+        "severity_category": "MEDIUM",
+        "altitude": 915.5,
+        "gps_source": "manual_verified",
+        "captured_at": "2026-11-04 10:25:00 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.605,
+          12.985
+        ]
+      },
+      "properties": {
+        "id": null,
+        "image_filename": "Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+        "detection_id": 1,
+        "source_type": "ground_truth_annotation",
+        "confidence": 1.0,
+        "severity_score": 16.48,
+        "severity_category": "LOW",
+        "altitude": 915.5,
+        "gps_source": "manual_verified",
+        "captured_at": "2026-11-04 10:25:00 UTC"
+      }
+    }
+  ]
+}

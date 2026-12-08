@@ -1,0 +1,56 @@
+{
+  "model": "outputs/training/cpu_pilot_5ep/weights/best.pt",
+  "dataset_yaml": "configs/dataset.yaml",
+  "device": "cpu",
+  "torch_threads": 4,
+  "confidence_threshold": 0.25,
+  "image_size": 512,
+  "images_processed": 5,
+  "class_names": {
+    "0": "pothole"
+  },
+  "results": [
+    {
+      "image": "outputs/inference/phase5_validation_samples/selected_inputs/crack_1_jpg.rf.f5761abe33ded1affbb3620407459525.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_verified/predictions/crack_1_jpg.rf.f5761abe33ded1affbb3620407459525.jpg",
+      "inference_time_ms": 1801.835,
+      "detections": []
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples/selected_inputs/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_verified/predictions/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "inference_time_ms": 50.052,
+      "detections": []
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples/selected_inputs/Pothole_185_jpg.rf.f1844750e29f604b485e7ad8ec74673c.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_verified/predictions/Pothole_185_jpg.rf.f1844750e29f604b485e7ad8ec74673c.jpg",
+      "inference_time_ms": 61.521,
+      "detections": []
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples/selected_inputs/Pothole_298_jpg.rf.a5485b67e872a78546e89c038f524bd1.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_verified/predictions/Pothole_298_jpg.rf.a5485b67e872a78546e89c038f524bd1.jpg",
+      "inference_time_ms": 48.953,
+      "detections": []
+    },
+    {
+      "image": "outputs/inference/phase5_validation_samples/selected_inputs/Pothole_360_jpg.rf.bfcbe32f7f1607507661badd4b05314d.jpg",
+      "annotated_output": "outputs/inference/phase5_validation_samples_verified/predictions/Pothole_360_jpg.rf.bfcbe32f7f1607507661badd4b05314d.jpg",
+      "inference_time_ms": 48.687,
+      "detections": [
+        {
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 0.255743,
+          "bbox_xyxy": [
+            234.086,
+            436.095,
+            408.905,
+            640.0
+          ]
+        }
+      ]
+    }
+  ]
+}

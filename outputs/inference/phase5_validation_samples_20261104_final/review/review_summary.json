@@ -1,0 +1,81 @@
+{
+  "model": "outputs/training/cpu_pilot_5ep/weights/best.pt",
+  "confidence_threshold": 0.25,
+  "matching_iou_threshold": 0.5,
+  "images_reviewed": 5,
+  "records": [
+    {
+      "image": "data/processed/curated_rgb_pothole/images/val/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.jpg",
+      "label": "data/processed/curated_rgb_pothole/labels/val/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.txt",
+      "prediction_image": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/outputs/inference/phase5_validation_samples_20261104_final/predictions/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.jpg",
+      "review_overlay": "outputs/inference/phase5_validation_samples_20261104_final/review/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.jpg",
+      "ground_truth_boxes": 0,
+      "predicted_boxes": 0,
+      "matches_at_iou_0_5": [],
+      "missed_ground_truth_indices_at_iou_0_5": [],
+      "false_positive_prediction_indices_at_iou_0_5": []
+    },
+    {
+      "image": "data/processed/curated_rgb_pothole/images/val/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "label": "data/processed/curated_rgb_pothole/labels/val/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.txt",
+      "prediction_image": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/outputs/inference/phase5_validation_samples_20261104_final/predictions/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "review_overlay": "outputs/inference/phase5_validation_samples_20261104_final/review/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "ground_truth_boxes": 1,
+      "predicted_boxes": 0,
+      "matches_at_iou_0_5": [],
+      "missed_ground_truth_indices_at_iou_0_5": [
+        0
+      ],
+      "false_positive_prediction_indices_at_iou_0_5": []
+    },
+    {
+      "image": "data/processed/curated_rgb_pothole/images/val/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+      "label": "data/processed/curated_rgb_pothole/labels/val/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.txt",
+      "prediction_image": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/outputs/inference/phase5_validation_samples_20261104_final/predictions/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+      "review_overlay": "outputs/inference/phase5_validation_samples_20261104_final/review/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+      "ground_truth_boxes": 2,
+      "predicted_boxes": 0,
+      "matches_at_iou_0_5": [],
+      "missed_ground_truth_indices_at_iou_0_5": [
+        0,
+        1
+      ],
+      "false_positive_prediction_indices_at_iou_0_5": []
+    },
+    {
+      "image": "data/processed/curated_rgb_pothole/images/val/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+      "label": "data/processed/curated_rgb_pothole/labels/val/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.txt",
+      "prediction_image": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/outputs/inference/phase5_validation_samples_20261104_final/predictions/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+      "review_overlay": "outputs/inference/phase5_validation_samples_20261104_final/review/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+      "ground_truth_boxes": 1,
+      "predicted_boxes": 0,
+      "matches_at_iou_0_5": [],
+      "missed_ground_truth_indices_at_iou_0_5": [
+        0
+      ],
+      "false_positive_prediction_indices_at_iou_0_5": []
+    },
+    {
+      "image": "data/processed/curated_rgb_pothole/images/val/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+      "label": "data/processed/curated_rgb_pothole/labels/val/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.txt",
+      "prediction_image": "C:/Users/Mohammed_Thayyab/Desktop/craftmen/outputs/inference/phase5_validation_samples_20261104_final/predictions/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+      "review_overlay": "outputs/inference/phase5_validation_samples_20261104_final/review/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+      "ground_truth_boxes": 2,
+      "predicted_boxes": 0,
+      "matches_at_iou_0_5": [],
+      "missed_ground_truth_indices_at_iou_0_5": [
+        0,
+        1
+      ],
+      "false_positive_prediction_indices_at_iou_0_5": []
+    }
+  ],
+  "contact_sheet": "outputs/inference/phase5_validation_samples_20261104_final/review/comparison_contact_sheet.jpg",
+  "totals": {
+    "ground_truth_boxes": 6,
+    "predicted_boxes": 0,
+    "matched_predictions": 0,
+    "missed_ground_truth_boxes": 6,
+    "false_positive_predictions": 0
+  }
+}

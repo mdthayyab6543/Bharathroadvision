@@ -1,0 +1,216 @@
+{
+  "assessment_type": "prototype_visual_heuristic",
+  "generated_at_utc": "2026-11-13T16:02:12.261355+00:00",
+  "source_detections_json": "outputs/inference/ground_truth_validation_samples.json",
+  "config_yaml": "configs/severity.yaml",
+  "config_parameters": {
+    "reference_area_ratio": 0.1,
+    "score_scale_max": 100.0,
+    "low_upper_bound": 25.0,
+    "medium_upper_bound": 60.0
+  },
+  "limitations": {
+    "depth_measured": false,
+    "volume_measured": false,
+    "physical_dimensions_measured": false,
+    "engineering_approved": false,
+    "statement": "Visual severity is a 2D bounding-box area heuristic only. It does not measure true pothole depth, physical volume, or structural road distress."
+  },
+  "total_images_processed": 5,
+  "results": [
+    {
+      "image_id": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "total_detections": 0,
+      "valid_detections": 0,
+      "low_count": 0,
+      "medium_count": 0,
+      "high_count": 0,
+      "visual_maintenance_indicator": "NO_DETECTIONS",
+      "detections": [],
+      "rejected_detections": [],
+      "disclaimer": "PROTOTYPE VISUAL HEURISTIC ONLY. Does not measure true pothole depth, volume, or structural road distress. Not an engineering-approved maintenance decision."
+    },
+    {
+      "image_id": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "total_detections": 1,
+      "valid_detections": 1,
+      "low_count": 0,
+      "medium_count": 0,
+      "high_count": 1,
+      "visual_maintenance_indicator": "HIGH",
+      "detections": [
+        {
+          "detection_index": 0,
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            0.0,
+            233.75,
+            640.0,
+            572.25
+          ],
+          "bbox_width_px": 640.0,
+          "bbox_height_px": 338.5,
+          "bbox_area_px": 216640.0,
+          "normalized_width": 1.0,
+          "normalized_height": 0.528906,
+          "normalized_area": 0.528906,
+          "severity_score": 100.0,
+          "severity_category": "HIGH"
+        }
+      ],
+      "rejected_detections": [],
+      "disclaimer": "PROTOTYPE VISUAL HEURISTIC ONLY. Does not measure true pothole depth, volume, or structural road distress. Not an engineering-approved maintenance decision."
+    },
+    {
+      "image_id": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "total_detections": 2,
+      "valid_detections": 2,
+      "low_count": 2,
+      "medium_count": 0,
+      "high_count": 0,
+      "visual_maintenance_indicator": "LOW",
+      "detections": [
+        {
+          "detection_index": 0,
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            304.5,
+            403.75,
+            438.5,
+            469.25
+          ],
+          "bbox_width_px": 134.0,
+          "bbox_height_px": 65.5,
+          "bbox_area_px": 8777.0,
+          "normalized_width": 0.209375,
+          "normalized_height": 0.102344,
+          "normalized_area": 0.021428,
+          "severity_score": 21.43,
+          "severity_category": "LOW"
+        },
+        {
+          "detection_index": 1,
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            195.25,
+            431.25,
+            250.75,
+            477.75
+          ],
+          "bbox_width_px": 55.5,
+          "bbox_height_px": 46.5,
+          "bbox_area_px": 2580.75,
+          "normalized_width": 0.086719,
+          "normalized_height": 0.072656,
+          "normalized_area": 0.006301,
+          "severity_score": 6.3,
+          "severity_category": "LOW"
+        }
+      ],
+      "rejected_detections": [],
+      "disclaimer": "PROTOTYPE VISUAL HEURISTIC ONLY. Does not measure true pothole depth, volume, or structural road distress. Not an engineering-approved maintenance decision."
+    },
+    {
+      "image_id": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "total_detections": 1,
+      "valid_detections": 1,
+      "low_count": 0,
+      "medium_count": 0,
+      "high_count": 1,
+      "visual_maintenance_indicator": "HIGH",
+      "detections": [
+        {
+          "detection_index": 0,
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            366.75,
+            319.25,
+            590.25,
+            593.75
+          ],
+          "bbox_width_px": 223.5,
+          "bbox_height_px": 274.5,
+          "bbox_area_px": 61350.75,
+          "normalized_width": 0.349219,
+          "normalized_height": 0.428906,
+          "normalized_area": 0.149782,
+          "severity_score": 100.0,
+          "severity_category": "HIGH"
+        }
+      ],
+      "rejected_detections": [],
+      "disclaimer": "PROTOTYPE VISUAL HEURISTIC ONLY. Does not measure true pothole depth, volume, or structural road distress. Not an engineering-approved maintenance decision."
+    },
+    {
+      "image_id": "outputs/inference/phase5_validation_samples_20261113_verified/selected_inputs/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+      "image_width": 640,
+      "image_height": 640,
+      "total_detections": 2,
+      "valid_detections": 2,
+      "low_count": 1,
+      "medium_count": 1,
+      "high_count": 0,
+      "visual_maintenance_indicator": "MEDIUM",
+      "detections": [
+        {
+          "detection_index": 0,
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            263.5,
+            267.0,
+            404.5,
+            361.0
+          ],
+          "bbox_width_px": 141.0,
+          "bbox_height_px": 94.0,
+          "bbox_area_px": 13254.0,
+          "normalized_width": 0.220312,
+          "normalized_height": 0.146875,
+          "normalized_area": 0.032358,
+          "severity_score": 32.36,
+          "severity_category": "MEDIUM"
+        },
+        {
+          "detection_index": 1,
+          "class_id": 0,
+          "class_name": "pothole",
+          "confidence": 1.0,
+          "bbox_xyxy": [
+            332.25,
+            226.75,
+            451.75,
+            283.25
+          ],
+          "bbox_width_px": 119.5,
+          "bbox_height_px": 56.5,
+          "bbox_area_px": 6751.75,
+          "normalized_width": 0.186719,
+          "normalized_height": 0.088281,
+          "normalized_area": 0.016484,
+          "severity_score": 16.48,
+          "severity_category": "LOW"
+        }
+      ],
+      "rejected_detections": [],
+      "disclaimer": "PROTOTYPE VISUAL HEURISTIC ONLY. Does not measure true pothole depth, volume, or structural road distress. Not an engineering-approved maintenance decision."
+    }
+  ]
+}

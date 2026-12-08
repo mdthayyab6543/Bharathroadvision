@@ -1,0 +1,5 @@
+data/processed/curated_rgb_pothole/images/val/crack_124_jpg.rf.27316e9cb32311b5e0d1a7ec81c6b166.jpg
+data/processed/curated_rgb_pothole/images/val/Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg
+data/processed/curated_rgb_pothole/images/val/Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg
+data/processed/curated_rgb_pothole/images/val/Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg
+data/processed/curated_rgb_pothole/images/val/Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg

@@ -1,0 +1,90 @@
+{
+  "total_clusters": 2,
+  "radius_meters": 50.0,
+  "clusters": [
+    {
+      "cluster_id": "cluster_001",
+      "center_latitude": 12.9719875,
+      "center_longitude": 77.5948425,
+      "total_detections": 4,
+      "low_count": 2,
+      "medium_count": 0,
+      "high_count": 2,
+      "record_ids": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "member_points": [
+        {
+          "id": null,
+          "image_filename": "Pothole_119_jpg.rf.e18fc01e9be43ac7c774c2e98688a7bf.jpg",
+          "latitude": 12.97185,
+          "longitude": 77.59472,
+          "severity_category": "HIGH",
+          "severity_score": 100.0
+        },
+        {
+          "id": null,
+          "image_filename": "Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+          "latitude": 12.9721,
+          "longitude": 77.59495,
+          "severity_category": "LOW",
+          "severity_score": 21.43
+        },
+        {
+          "id": null,
+          "image_filename": "Pothole_246_jpg.rf.53a616f924d5e16d31d44cbd37289c3c.jpg",
+          "latitude": 12.9721,
+          "longitude": 77.59495,
+          "severity_category": "LOW",
+          "severity_score": 6.3
+        },
+        {
+          "id": null,
+          "image_filename": "Pothole_339_jpg.rf.29caaf047720c49bc462b3893981074e.jpg",
+          "latitude": 12.9719,
+          "longitude": 77.59475,
+          "severity_category": "HIGH",
+          "severity_score": 100.0
+        }
+      ],
+      "radius_meters": 50.0,
+      "disclaimer": "Geographic grouping heuristic only. Does not measure traffic volume, road hierarchy, sub-base failure, or official civil repair urgency."
+    },
+    {
+      "cluster_id": "cluster_002",
+      "center_latitude": 12.985,
+      "center_longitude": 77.605,
+      "total_detections": 2,
+      "low_count": 1,
+      "medium_count": 1,
+      "high_count": 0,
+      "record_ids": [
+        0,
+        1
+      ],
+      "member_points": [
+        {
+          "id": null,
+          "image_filename": "Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+          "latitude": 12.985,
+          "longitude": 77.605,
+          "severity_category": "MEDIUM",
+          "severity_score": 32.36
+        },
+        {
+          "id": null,
+          "image_filename": "Surface_208_jpg.rf.2a2058bca92cdfb5d871d01f749e071d.jpg",
+          "latitude": 12.985,
+          "longitude": 77.605,
+          "severity_category": "LOW",
+          "severity_score": 16.48
+        }
+      ],
+      "radius_meters": 50.0,
+      "disclaimer": "Geographic grouping heuristic only. Does not measure traffic volume, road hierarchy, sub-base failure, or official civil repair urgency."
+    }
+  ]
+}
